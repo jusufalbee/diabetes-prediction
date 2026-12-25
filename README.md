@@ -1,10 +1,6 @@
-# 🩺 Diabetes Prediction System using Support Vector Machine (SVM)
+#  Diabetes Prediction System using Support Vector Machine (SVM)
 
 This machine learning project predicts whether a patient has diabetes based on specific medical indicators. The model is built using a **Support Vector Machine (SVM)** classifier trained on the historical **PIMA Indians Diabetes Dataset**.
-
----
-
-## 📊 Dataset Overview
 
 The dataset consists of **768 patient records** with **8 medical features** and 1 target label:
 
@@ -18,9 +14,7 @@ The dataset consists of **768 patient records** with **8 medical features** and 
 * **Age**: Age in years.
 * **Outcome** *(Target)*: `1` for Diabetic, `0` for Non-Diabetic.
 
----
-
-## ⚙️ Workflow Steps
+**How was the model made**
 
 1. **Exploratory Data Analysis (EDA)**: Inspecting data dimensions, summary statistics, and target class distributions.
 2. **Data Preprocessing**: Standardizing features using Scikit-Learn's `StandardScaler` to optimize SVM performance.
@@ -29,18 +23,8 @@ The dataset consists of **768 patient records** with **8 medical features** and 
 5. **Model Evaluation**: Evaluating accuracy on both training and test sets.
 6. **Inference Pipeline**: Building a prediction routine for new single-instance patient data.
 
----
 
-## 🚀 Model Performance
+Performance
 
 * **Training Accuracy**: ~78.66%
 * **Test Accuracy**: ~77.27%
-
----
-
-## 🛠️ How to Run
-
-### 1. Prerequisites
-Ensure you have Python installed along with the required libraries:
-```bash
-pip install numpy pandas scikit-learn
